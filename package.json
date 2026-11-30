@@ -1,0 +1,87 @@
+{
+  "name": "dsh-ai-intel",
+  "version": "0.8.0",
+  "description": "AI 情报台：聚合 AI 建模、AI PCB、AI 编程、国务院政策、国际热点与 DSH 动态的只读情报看板，支持 AI 中文摘要、搜索与星标关注。",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "k4104",
+    "url": "https://github.com/k4104"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/k4104/dsh-ai-intel.git"
+  },
+  "homepage": "https://github.com/k4104/dsh-ai-intel#readme",
+  "bugs": {
+    "url": "https://github.com/k4104/dsh-ai-intel/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "ai",
+    "news",
+    "intelligence",
+    "dashboard",
+    "ai-modeling",
+    "pcb",
+    "embedded",
+    "qt"
+  ],
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.1-rc.2 <0.3.0 || >=0.2.2-rc.1 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0",
+    "node-html-parser": "^6.1.13",
+    "undici": "^8.14.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "category": "knowledge",
+    "displayName": "AI 情报台",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    },
+    "compatibility": {
+      "dsh": ">=0.2.1-rc.2 <0.3.0 || >=0.2.2-rc.1 <0.3.0",
+      "profiles": [
+        "web"
+      ]
+    }
+  }
+}
