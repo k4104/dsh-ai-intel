@@ -9,7 +9,7 @@
 - [x] CI 通过（语法检查、M5/M6 冒烟测试、`npm pack --dry-run`）
 - [x] `package.json`：`license`、`repository`、`engines.dsh`、`dsh.bundle.patch`、`exports["./client"]` 齐全
 - [x] 包名 `dsh-ai-intel` 在 npm 查询为 404（未被占用）
-- [ ] npm 发布：当前机器未登录 npm（`npm whoami` → `ENEEDAUTH`）
+- [ ] npm 发布：已登录 `kk9527`；`npm publish` 返回 403，需要 OTP 或开启 bypass 2FA 的 granular token
 - [ ] dshopen 收录：需 npm 包发布后提交 issue
 - [ ] README 插件市场徽章：收录后添加
 
@@ -29,6 +29,24 @@ npm whoami
 ```
 
 不要使用 scope 包；当前包名就是 `dsh-ai-intel`。
+
+### 2FA 发布方式
+
+npm 账号启用了 2FA，`npm publish` 需要一次性验证码：
+
+```bash
+npm publish --otp=123456
+```
+
+或者在 npm 账号中创建 **Granular Access Token** 并开启 “bypass 2FA for publishing”，然后：
+
+```bash
+export NPM_TOKEN=...
+npm config set //registry.npmjs.org/:_authToken "$NPM_TOKEN"
+npm publish
+```
+
+不要把 token 写入仓库或本文档。
 
 ## 2. 发布前检查
 
