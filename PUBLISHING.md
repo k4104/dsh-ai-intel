@@ -9,8 +9,8 @@
 - [x] CI 通过（语法检查、M5/M6 冒烟测试、`npm pack --dry-run`）
 - [x] `package.json`：`license`、`repository`、`engines.dsh`、`dsh.bundle.patch`、`exports["./client"]` 齐全
 - [x] 包名 `dsh-ai-intel` 在 npm 查询为 404（未被占用）
-- [ ] npm 发布：已登录 `kk9527`；`npm publish` 返回 403，需要 OTP 或开启 bypass 2FA 的 granular token
-- [ ] dshopen 收录：需 npm 包发布后提交 issue
+- [x] npm 发布：`0.8.1`、`0.8.2` 已发布（`npm view dsh-ai-intel version`）
+- [x] dshopen 收录：issue #870 已提交，等待审核
 - [ ] README 插件市场徽章：收录后添加
 
 ## 1. 登录 npm
@@ -87,7 +87,7 @@ npm view dsh-ai-intel version
 npm view dsh-ai-intel license repository
 ```
 
-预期版本：`0.8.1`。
+预期版本：`0.8.2`。
 
 ## 4. 提交 dshopen 收录
 

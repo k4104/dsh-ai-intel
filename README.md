@@ -1,14 +1,15 @@
 # AI 情报台 / DSH AI Intel
 
 [![CI](https://github.com/k4104/dsh-ai-intel/actions/workflows/ci.yml/badge.svg)](https://github.com/k4104/dsh-ai-intel/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/dsh-ai-intel)](https://www.npmjs.com/package/dsh-ai-intel)
 [![Release](https://img.shields.io/github/v/release/k4104/dsh-ai-intel)](https://github.com/k4104/dsh-ai-intel/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-0.2.x-4f7cff)](https://github.com/deepseek-ai)
 
 DeepSeek Harness（DSH）的只读情报聚合插件。侧边栏一个入口，主区域一个多板块看板，把 AI 建模、AI PCB、AI 编程、国务院政策、国际热点与 DSH 动态集中展示，标注来源，支持自动/手动刷新、AI 中文摘要、搜索与星标关注。
 
-> **当前版本：v0.8.1**
-> 仓库源码已完整可运行；npm 包与 dshopen 插件市场收录尚待发布。当前推荐从源码以 `link:` 方式安装。
+> **当前版本：v0.8.2**
+> npm 包已发布；dshopen 插件市场收录审核中（[issue #870](https://github.com/polang233/dsh-plugin-index/issues/870)）。npm 安装可直接使用，源码 `link:` 方式保留给本地开发。
 
 ## 界面预览
 
@@ -80,9 +81,9 @@ dsh plugin --profile desktop add "link:G:\path\to\dsh-ai-intel"
 
 > `link:` 适合本地开发和当前未上架阶段，不写入插件市场安装文档。
 
-### 插件市场 / npm（待发布）
+### npm 安装（已发布）
 
-源码尚未发布到 npm，也未提交 dshopen 收录。发布步骤与收录材料见 [PUBLISHING.md](https://github.com/k4104/dsh-ai-intel/blob/main/PUBLISHING.md)。发布后标准安装方式为：
+npm 包已发布，dshopen 收录审核中；审核通过前不会出现在 DSH「发现」市场。标准安装方式：
 
 ```bash
 dsh plugin --profile desktop add dsh-ai-intel
@@ -182,7 +183,7 @@ npm pack --dry-run                  # 检查发布内容
 - 证监会等政府站点偶发网络失败；失败时保留缓存。
 - 关注优先只作用于「最新/热度」；GitHub 星榜和 DSH 周榜保持原排行。
 - 未实现导出与自动保留清理；历史数据需自行管理。
-- 尚未发布到 npm / dshopen；当前请使用 `link:` 安装。
+- dshopen 收录审核中；npm 包已可直接安装。
 - 主要在 Windows 11 + DSH 0.2.2 上验证。
 
 ## 贡献

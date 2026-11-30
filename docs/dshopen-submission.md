@@ -43,7 +43,7 @@ DeepSeek Harness 的只读情报聚合看板：聚合 AI 建模、AI PCB、AI �
 
 ### 安装
 
-npm 发布后：
+npm 已发布（0.8.2）：
 
 ```bash
 dsh plugin --profile desktop add dsh-ai-intel

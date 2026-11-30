@@ -1,6 +1,6 @@
 {
   "name": "dsh-ai-intel",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "AI 情报台：聚合 AI 建模、AI PCB、AI 编程、国务院政策、国际热点与 DSH 动态的只读情报看板，支持 AI 中文摘要、搜索与星标关注。",
   "type": "module",
   "license": "MIT",

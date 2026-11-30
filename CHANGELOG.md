@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.2 — 2026-11-30
+
+- Documentation release: npm badges, npm install instructions, and dshopen submission status.
+
 ## 0.8.1 — 2026-11-30
 
 - Republish after an npm staging placeholder occupied 0.8.0. No functional changes.
