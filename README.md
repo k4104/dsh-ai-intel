@@ -10,6 +10,16 @@ DeepSeek Harness（DSH）的只读情报聚合插件。侧边栏一个入口，�
 > **当前版本：v0.8.0**
 > 仓库源码已完整可运行；npm 包与 dshopen 插件市场收录尚待发布。当前推荐从源码以 `link:` 方式安装。
 
+## 界面预览
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/k4104/dsh-ai-intel/main/docs/screenshots/01-overview.png" alt="AI 情报台总览" width="49%" />
+  <img src="https://raw.githubusercontent.com/k4104/dsh-ai-intel/main/docs/screenshots/02-favorite.png" alt="星标关注" width="49%" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/k4104/dsh-ai-intel/main/docs/screenshots/03-back-to-top.png" alt="返回顶部" width="70%" />
+</p>
+
 ## 功能
 
 | 功能 | 说明 |
@@ -72,7 +82,7 @@ dsh plugin --profile desktop add "link:G:\path\to\dsh-ai-intel"
 
 ### 插件市场 / npm（待发布）
 
-源码尚未发布到 npm，也未提交 dshopen 收录。发布后标准安装方式为：
+源码尚未发布到 npm，也未提交 dshopen 收录。发布步骤与收录材料见 [PUBLISHING.md](https://github.com/k4104/dsh-ai-intel/blob/main/PUBLISHING.md)。发布后标准安装方式为：
 
 ```bash
 dsh plugin --profile desktop add dsh-ai-intel
