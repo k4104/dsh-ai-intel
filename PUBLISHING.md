@@ -11,6 +11,7 @@
 - [x] 包名 `dsh-ai-intel` 在 npm 查询为 404（未被占用）
 - [x] npm 发布：`0.8.1`、`0.8.2` 已发布（`npm view dsh-ai-intel version`）
 - [x] dshopen 收录：issue #870 已提交，等待审核
+- [x] 标准安装验证：`dsh plugin --profile desktop add dsh-ai-intel@0.8.2` 成功，界面正常
 - [ ] README 插件市场徽章：收录后添加
 
 ## 1. 登录 npm
