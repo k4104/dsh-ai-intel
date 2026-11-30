@@ -1,6 +1,7 @@
 # AI 情报台 / DSH AI Intel
 
 [![CI](https://github.com/k4104/dsh-ai-intel/actions/workflows/ci.yml/badge.svg)](https://github.com/k4104/dsh-ai-intel/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/k4104/dsh-ai-intel)](https://github.com/k4104/dsh-ai-intel/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-0.2.x-4f7cff)](https://github.com/deepseek-ai)
 
