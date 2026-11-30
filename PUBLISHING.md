@@ -5,7 +5,7 @@
 ## 当前状态
 
 - [x] 公开 GitHub 仓库：https://github.com/k4104/dsh-ai-intel
-- [x] `main` 已推送，tag `v0.8.0`，GitHub Release 已创建
+- [x] `main` 已推送，tag `v0.8.1`，GitHub Release 已创建
 - [x] CI 通过（语法检查、M5/M6 冒烟测试、`npm pack --dry-run`）
 - [x] `package.json`：`license`、`repository`、`engines.dsh`、`dsh.bundle.patch`、`exports["./client"]` 齐全
 - [x] 包名 `dsh-ai-intel` 在 npm 查询为 404（未被占用）
@@ -87,7 +87,7 @@ npm view dsh-ai-intel version
 npm view dsh-ai-intel license repository
 ```
 
-预期版本：`0.8.0`。
+预期版本：`0.8.1`。
 
 ## 4. 提交 dshopen 收录
 

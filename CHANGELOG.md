@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.1 — 2026-11-30
+
+- Republish after an npm staging placeholder occupied 0.8.0. No functional changes.
+
 ## 0.8.0 — 2026-11-30
 
 - Added per-source enable/disable checkboxes in settings; changes apply on the next collection run.
